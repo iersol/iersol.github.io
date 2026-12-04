@@ -1,0 +1,1338 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>东北坑上全集_东北农村题材短视频合集_炕上生活原创影像平台</title>
+<meta name="description" content="炕上火塘影像官方网站，专注东北坑上全集原创短视频，记录火炕、热炕头与东北农家四季生活，提供正版高清内容与创作者社区。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b8410f'/%3E%3Cpath d='M14 46V26l18-10 18 10v20H14z' fill='%23f6e6d2'/%3E%3Crect x='26' y='34' width='12' height='12' fill='%23b8410f'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --amber:#b8410f;
+    --amber-deep:#8a2f0a;
+    --amber-soft:#f2a65a;
+    --cream:#faf3e8;
+    --cream-2:#f4e7d4;
+    --ink:#2b1d13;
+    --ink-soft:#5c4632;
+    --line:#e3d2ba;
+    --white:#fffdf9;
+    --shadow:0 10px 28px rgba(94,52,18,.12);
+    --shadow-sm:0 4px 14px rgba(94,52,18,.09);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:120px}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  ul{list-style:none}
+  .wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+  .sticky-head{position:sticky;top:0;z-index:80}
+
+  /* 公告条 + 页头 */
+  .announce{
+    background:linear-gradient(90deg,var(--amber-deep),var(--amber));
+    color:#fff5e8;
+    font-size:13.5px;
+    letter-spacing:.02em;
+  }
+  .announce .wrap{
+    display:flex;align-items:center;gap:14px;
+    min-height:42px;padding:6px 0;flex-wrap:wrap;
+  }
+  .announce .tag{
+    flex:0 0 auto;
+    background:rgba(255,255,255,.2);
+    border:1px solid rgba(255,255,255,.4);
+    border-radius:999px;
+    padding:1px 10px;
+    font-size:12px;
+    font-weight:600;
+  }
+  .announce-roll{flex:1 1 320px;min-width:0;overflow:hidden;position:relative;height:22px}
+  .announce-roll ul{position:absolute;inset:0;transition:transform .5s ease}
+  .announce-roll li{height:22px;line-height:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .announce-roll li b{color:#ffe0b8;font-weight:600}
+  .announce .more{font-size:12.5px;opacity:.9;white-space:nowrap;border-bottom:1px dashed rgba(255,255,255,.6)}
+
+  .topbar{
+    background:var(--white);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 2px 0 rgba(94,52,18,.02);
+  }
+  .topbar .wrap{
+    display:flex;align-items:center;gap:26px;
+    min-height:72px;
+  }
+  .brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+  .brand-mark{
+    width:42px;height:42px;border-radius:12px;
+    background:linear-gradient(150deg,#c9501a,#8a2f0a);
+    display:grid;place-items:center;color:#fff5e8;
+    font-weight:800;font-size:18px;letter-spacing:-1px;
+    box-shadow:inset 0 -3px 0 rgba(0,0,0,.18);
+  }
+  .brand-text b{display:block;font-size:18px;letter-spacing:.04em;line-height:1.2}
+  .brand-text span{font-size:11.5px;color:var(--ink-soft);letter-spacing:.16em}
+  nav.main{flex:1 1 auto;min-width:0}
+  nav.main ul{display:flex;gap:22px;flex-wrap:wrap}
+  nav.main a{
+    font-size:14.5px;color:var(--ink-soft);position:relative;padding:6px 0;display:inline-block;
+  }
+  nav.main a::after{
+    content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;
+    background:var(--amber);transition:right .25s ease;
+  }
+  nav.main a:hover{color:var(--amber)}
+  nav.main a:hover::after{right:0}
+  .head-tools{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+  .search{
+    display:flex;align-items:center;gap:6px;
+    background:var(--cream);border:1px solid var(--line);border-radius:999px;
+    padding:5px 6px 5px 14px;
+  }
+  .search input{
+    border:none;background:transparent;outline:none;width:150px;font-size:13.5px;color:var(--ink);
+  }
+  .search input::placeholder{color:#a08a70}
+  .search button{
+    background:var(--amber);color:#fff;border-radius:999px;
+    font-size:13px;padding:5px 13px;font-weight:600;
+  }
+  .menu-toggle{
+    display:none;width:40px;height:40px;border-radius:10px;
+    border:1px solid var(--line);background:var(--cream);
+    font-size:18px;line-height:1;color:var(--ink);
+  }
+
+  /* 首屏 */
+  .hero{padding:42px 0 10px;position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;right:-140px;top:-120px;width:460px;height:460px;
+    background:radial-gradient(circle,rgba(242,166,90,.28),transparent 68%);
+    border-radius:50%;pointer-events:none;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:5fr 5fr;gap:44px;align-items:center;
+  }
+  .hero-copy{max-width:560px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12.5px;letter-spacing:.18em;color:var(--amber-deep);
+    background:var(--cream-2);border:1px solid var(--line);
+    border-radius:999px;padding:4px 14px;font-weight:600;
+  }
+  .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--amber);display:inline-block}
+  h1{
+    font-size:clamp(30px,4.1vw,50px);line-height:1.18;letter-spacing:.01em;
+    margin:18px 0 14px;font-weight:800;
+  }
+  h1 em{font-style:normal;color:var(--amber);position:relative}
+  h1 em::after{
+    content:"";position:absolute;left:0;right:0;bottom:3px;height:9px;
+    background:rgba(242,166,90,.45);z-index:-1;border-radius:3px;
+  }
+  .hero-copy p.lead{font-size:16.5px;color:var(--ink-soft);margin-bottom:16px}
+  .intro-box{
+    font-size:14px;color:var(--ink-soft);background:var(--white);
+    border-left:4px solid var(--amber-soft);border-radius:0 12px 12px 0;
+    padding:14px 18px;box-shadow:var(--shadow-sm);margin-bottom:22px;
+  }
+  .intro-box b{color:var(--ink)}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;
+    padding:11px 22px;border-radius:999px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--amber);color:#fff;box-shadow:0 8px 18px rgba(184,65,15,.28)}
+  .btn-primary:hover{background:var(--amber-deep);transform:translateY(-2px)}
+  .btn-ghost{background:var(--white);color:var(--amber-deep);border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+  .btn-ghost:hover{transform:translateY(-2px);border-color:var(--amber-soft)}
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .stat{
+    background:var(--white);border:1px solid var(--line);border-radius:14px;
+    padding:12px 14px;box-shadow:var(--shadow-sm);
+  }
+  .stat b{font-size:23px;color:var(--amber-deep);display:block;line-height:1.25;font-variant-numeric:tabular-nums}
+  .stat small{font-size:12.5px;color:var(--ink-soft);display:block}
+
+  .hero-visual{position:relative}
+  .hero-frame{
+    border-radius:22px;overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow);background:var(--white);
+  }
+  .hero-frame img{width:100%;aspect-ratio:4/3.1;object-fit:cover}
+  .hero-caption{
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+    padding:12px 16px;font-size:13px;color:var(--ink-soft);
+    border-top:1px solid var(--line);background:var(--white);
+  }
+  .hero-caption b{color:var(--ink)}
+  .live-dot{
+    display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--amber-deep);font-weight:600;
+  }
+  .live-dot i{width:8px;height:8px;border-radius:50%;background:var(--amber);animation:pulse 1.6s infinite}
+  @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.8)}}
+
+  /* 通用 section */
+  section{padding:46px 0}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+  .sec-head h2{
+    font-size:clamp(22px,2.6vw,30px);line-height:1.3;font-weight:800;letter-spacing:.01em;
+    position:relative;padding-left:18px;
+  }
+  .sec-head h2::before{
+    content:"";position:absolute;left:0;top:8px;bottom:8px;width:6px;border-radius:4px;
+    background:linear-gradient(var(--amber),var(--amber-soft));
+  }
+  .sec-head .sub{font-size:14px;color:var(--ink-soft);max-width:520px}
+  .sec-head .sub b{color:var(--amber-deep)}
+  .sec-head.compact h2{font-size:22px}
+
+  /* 焦点 + 视频列表 */
+  .focus-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:30px;align-items:start}
+  .focus-card{
+    background:var(--white);border:1px solid var(--line);border-radius:20px;
+    overflow:hidden;box-shadow:var(--shadow);
+  }
+  .focus-card .thumb{position:relative}
+  .focus-card .thumb img{width:100%;aspect-ratio:16/9.6;object-fit:cover}
+  .play-badge{
+    position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:7px;
+    background:rgba(43,29,19,.78);color:#fff;font-size:12.5px;padding:5px 12px;border-radius:999px;
+    backdrop-filter:blur(4px);
+  }
+  .play-badge svg{width:12px;height:12px;fill:#fff}
+  .focus-body{padding:18px 20px 20px}
+  .tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+  .tag{
+    font-size:11.5px;color:var(--amber-deep);background:var(--cream-2);
+    border-radius:999px;padding:2px 10px;border:1px solid var(--line);white-space:nowrap;
+  }
+  .focus-body h3{font-size:19.5px;line-height:1.4;margin-bottom:8px}
+  .focus-body p{font-size:14px;color:var(--ink-soft);margin-bottom:14px}
+  .meta-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-soft)}
+  .meta-row .author{display:inline-flex;align-items:center;gap:7px;color:var(--ink);font-weight:600}
+  .meta-row .author .mini{
+    width:22px;height:22px;border-radius:50%;object-fit:cover;
+    border:1px solid var(--line);
+  }
+  .meta-row span.dot::before{content:"·";margin:0 2px;color:#c3ab90}
+
+  .video-list{display:flex;flex-direction:column;gap:14px}
+  .video-item{
+    background:var(--white);border:1px solid var(--line);border-radius:14px;
+    padding:15px 17px;box-shadow:var(--shadow-sm);
+    transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  }
+  .video-item:hover{transform:translateY(-3px);border-color:var(--amber-soft);box-shadow:var(--shadow)}
+  .video-item-top{display:flex;gap:12px;align-items:flex-start}
+  .rank-badge{
+    flex:0 0 auto;width:26px;height:26px;border-radius:8px;
+    display:grid;place-items:center;font-size:12.5px;font-weight:700;
+    background:var(--cream-2);color:var(--amber-deep);border:1px solid var(--line);
+  }
+  .video-item h3{font-size:15.5px;line-height:1.45;margin-bottom:4px}
+  .video-item p{font-size:13px;color:var(--ink-soft);margin-bottom:9px}
+  .video-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-soft)}
+  .video-foot .acts{display:flex;gap:8px;flex-wrap:wrap}
+  .act-btn{
+    display:inline-flex;align-items:center;gap:5px;
+    border:1px solid var(--line);background:var(--cream);
+    border-radius:999px;padding:3px 11px;font-size:12px;color:var(--ink-soft);
+    transition:all .16s ease;
+  }
+  .act-btn:hover{border-color:var(--amber-soft);color:var(--amber-deep)}
+  .act-btn.on{background:var(--amber);border-color:var(--amber);color:#fff}
+  .act-btn.on svg{fill:#fff}
+  .act-btn svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8}
+
+  /* 关键词解析 */
+  .deep{
+    background:linear-gradient(180deg,var(--cream-2),var(--cream) 40%);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .deep-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:36px;align-items:start}
+  .deep-main h3{font-size:18px;margin:22px 0 9px;color:var(--amber-deep)}
+  .deep-main h3:first-child{margin-top:0}
+  .deep-main p{font-size:14.6px;color:var(--ink-soft);margin-bottom:12px}
+  .deep-main p b{color:var(--ink)}
+  .deep-quote{
+    background:var(--white);border-radius:16px;border:1px solid var(--line);
+    padding:18px 20px;box-shadow:var(--shadow-sm);
+  }
+  .deep-quote h4{font-size:14.5px;margin-bottom:12px;color:var(--ink)}
+  .deep-quote dl{display:grid;grid-template-columns:auto 1fr;gap:9px 14px;font-size:13px}
+  .deep-quote dt{color:var(--ink-soft)}
+  .deep-quote dd{color:var(--ink);font-weight:600;text-align:right}
+  .deep-quote .note{font-size:12.5px;color:var(--ink-soft);border-top:1px dashed var(--line);margin-top:14px;padding-top:12px}
+
+  /* 专题 */
+  .topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:20px}
+  .topic{
+    background:var(--white);border:1px solid var(--line);border-radius:18px;
+    padding:20px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:10px;
+    transition:transform .18s ease,box-shadow .18s ease;
+  }
+  .topic:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .topic .state{
+    align-self:flex-start;font-size:11.5px;font-weight:600;padding:2px 10px;border-radius:999px;
+    background:var(--cream-2);color:var(--amber-deep);border:1px solid var(--line);
+  }
+  .topic .state.hot{background:var(--amber);color:#fff;border-color:var(--amber)}
+  .topic h3{font-size:16.5px;line-height:1.4}
+  .topic p{font-size:13px;color:var(--ink-soft)}
+  .topic ul{display:flex;flex-direction:column;gap:7px;margin-top:2px}
+  .topic li{font-size:13px;color:var(--ink-soft);padding-left:16px;position:relative}
+  .topic li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--amber-soft)}
+  .topic .go{font-size:13px;font-weight:600;color:var(--amber-deep);margin-top:auto;padding-top:6px}
+
+  /* 作者 */
+  .authors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+  .author-card{
+    background:var(--white);border:1px solid var(--line);border-radius:18px;
+    padding:18px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:10px;
+    transition:transform .18s ease,box-shadow .18s ease;
+  }
+  .author-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .author-head{display:flex;align-items:center;gap:12px}
+  .avatar{width:48px;height:48px;border-radius:14px;flex:0 0 auto;border:1px solid var(--line);object-fit:cover}
+  .author-head b{font-size:15.5px;display:block;line-height:1.3}
+  .author-head small{font-size:12px;color:var(--ink-soft)}
+  .author-card p{font-size:13px;color:var(--ink-soft)}
+  .author-nums{display:flex;gap:16px;font-size:12.5px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:10px;margin-top:auto}
+  .author-nums b{color:var(--amber-deep);font-variant-numeric:tabular-nums}
+  .author-link{font-size:12.5px;color:var(--amber-deep);font-weight:600;text-align:left}
+
+  /* 榜单 / 评价双列 */
+  .board-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:start}
+  .rank-list{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm)}
+  .rank-list .tabs{display:flex;gap:0;border-bottom:1px solid var(--line);background:var(--cream-2)}
+  .rank-list .tabs button{
+    flex:1;padding:11px 8px;font-size:13.5px;color:var(--ink-soft);font-weight:600;position:relative;
+  }
+  .rank-list .tabs button.on{color:var(--amber-deep);background:var(--white)}
+  .rank-list .tabs button.on::after{content:"";position:absolute;left:22%;right:22%;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--amber)}
+  .rank-rows{padding:6px 6px 10px}
+  .rank-row{
+    display:flex;gap:12px;align-items:center;padding:11px 12px;border-radius:12px;transition:background .15s ease;
+  }
+  .rank-row:hover{background:var(--cream)}
+  .rank-row .no{width:24px;font-weight:800;color:#c9a684;font-size:15px;text-align:center;flex:0 0 auto}
+  .rank-row .no.top{color:var(--amber)}
+  .rank-row .info{flex:1;min-width:0}
+  .rank-row .info b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .rank-row .info small{font-size:12px;color:var(--ink-soft)}
+  .rank-row .heat{font-size:12.5px;font-weight:700;color:var(--amber-deep);white-space:nowrap;font-variant-numeric:tabular-nums}
+
+  .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+  .review{
+    background:var(--white);border:1px solid var(--line);border-radius:16px;padding:16px 18px;
+    box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:8px;
+    position:relative;
+  }
+  .review::before{
+    content:"“";position:absolute;right:14px;top:2px;font-size:42px;line-height:1;color:var(--cream-2);font-family:Georgia,serif;
+  }
+  .review .r-head{display:flex;align-items:center;gap:9px}
+  .review .r-head .mini{width:28px;height:28px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+  .review .r-head b{font-size:13.5px}
+  .review .r-head small{font-size:11.5px;color:var(--ink-soft);margin-left:auto}
+  .review p{font-size:13px;color:var(--ink-soft)}
+  .stars{color:var(--amber-soft);font-size:12px;letter-spacing:2px}
+
+  /* 动态 / FAQ / 合作 */
+  .aux-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:start}
+  .news{display:flex;flex-direction:column;gap:0;background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm)}
+  .news-item{padding:14px 18px;border-bottom:1px dashed var(--line);display:flex;gap:12px;align-items:flex-start}
+  .news-item:last-child{border-bottom:none}
+  .news-item time{font-size:12px;color:var(--amber-deep);font-weight:700;white-space:nowrap;padding-top:2px;font-variant-numeric:tabular-nums}
+  .news-item b{font-size:14px;display:block;margin-bottom:2px}
+  .news-item p{font-size:12.5px;color:var(--ink-soft)}
+
+  details.faq{
+    background:var(--white);border:1px solid var(--line);border-radius:14px;
+    padding:0 16px;margin-bottom:10px;box-shadow:var(--shadow-sm);overflow:hidden;
+  }
+  details.faq summary{
+    cursor:pointer;list-style:none;font-size:14.5px;font-weight:600;padding:14px 26px 14px 0;
+    position:relative;color:var(--ink);
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{
+    content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+    font-size:18px;color:var(--amber);font-weight:400;transition:transform .2s ease;
+  }
+  details.faq[open] summary::after{content:"−"}
+  details.faq .ans{font-size:13.2px;color:var(--ink-soft);padding-bottom:15px;border-top:1px dashed var(--line);padding-top:11px}
+
+  .partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin-top:18px}
+  .partner{
+    background:var(--white);border:1px solid var(--line);border-radius:12px;
+    padding:14px 10px;text-align:center;font-size:13px;color:var(--ink-soft);font-weight:600;
+    box-shadow:var(--shadow-sm);transition:all .16s ease;
+  }
+  .partner:hover{border-color:var(--amber-soft);color:var(--amber-deep);transform:translateY(-2px)}
+
+  /* 页脚 */
+  footer{
+    background:linear-gradient(180deg,#2b1d13,#1f150e);color:#d9c8b4;
+    padding:44px 0 20px;margin-top:20px;
+  }
+  .foot-grid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:30px;margin-bottom:28px}
+  .foot-brand b{color:#fff;font-size:19px;display:block;margin-bottom:8px;letter-spacing:.04em}
+  .foot-brand p{font-size:13px;line-height:1.8;color:#bfa992;max-width:330px}
+  .foot-brand .foot-slogan{margin-top:12px;font-size:12.5px;color:#a9927c}
+  .foot-col b{color:#fff;font-size:14px;display:block;margin-bottom:11px}
+  .foot-col ul{display:flex;flex-direction:column;gap:8px}
+  .foot-col a{font-size:13px;color:#bfa992;transition:color .15s ease}
+  .foot-col a:hover{color:var(--amber-soft)}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.1);padding-top:18px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    font-size:12.5px;color:#9d8670;
+  }
+  .foot-bottom a{color:#bfa992}
+
+  /* 弹窗 & Toast */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(30,18,10,.55);z-index:200;
+    display:none;align-items:center;justify-content:center;padding:20px;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:var(--white);border-radius:20px;max-width:480px;width:100%;
+    padding:24px 24px 20px;box-shadow:0 30px 60px rgba(0,0,0,.35);
+    animation:pop .2s ease;position:relative;
+  }
+  @keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+  .modal h3{font-size:18px;margin-bottom:6px;padding-right:26px}
+  .modal p{font-size:13.5px;color:var(--ink-soft);margin-bottom:14px}
+  .modal label{font-size:13px;font-weight:600;display:block;margin:10px 0 5px}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 12px;
+    font-size:13.5px;font-family:inherit;background:var(--cream);outline:none;color:var(--ink);
+  }
+  .modal textarea{min-height:88px;resize:vertical}
+  .modal input:focus,.modal textarea:focus{border-color:var(--amber-soft);background:#fff}
+  .modal .modal-foot{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+  .modal .close{
+    position:absolute;right:14px;top:12px;font-size:20px;color:var(--ink-soft);
+    width:30px;height:30px;border-radius:50%;line-height:1;
+  }
+  .modal .close:hover{background:var(--cream-2)}
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:#2b1d13;color:#fff5e8;padding:11px 22px;border-radius:999px;
+    font-size:13.5px;box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:300;
+    opacity:0;pointer-events:none;transition:all .25s ease;white-space:nowrap;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  .to-top{
+    position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+    background:var(--amber);color:#fff;display:grid;place-items:center;
+    box-shadow:0 10px 22px rgba(184,65,15,.35);z-index:90;
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+    transform:translateY(10px);
+  }
+  .to-top.show{opacity:1;pointer-events:auto;transform:none}
+  .to-top svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+  /* 搜索反馈 */
+  .search-feedback{
+    font-size:13px;color:var(--amber-deep);font-weight:600;
+    background:var(--cream-2);border:1px dashed var(--amber-soft);border-radius:10px;
+    padding:9px 14px;margin-bottom:18px;display:none;
+  }
+  .search-feedback.show{display:block}
+  .hidden-item{display:none !important}
+
+  @media (max-width:960px){
+    .hero-grid{grid-template-columns:1fr;gap:30px}
+    .hero-visual{order:-1}
+    .focus-grid,.deep-grid,.board-grid,.aux-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .deep-quote{order:-1}
+  }
+  @media (max-width:840px){
+    .menu-toggle{display:grid;place-items:center}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--white);border-bottom:1px solid var(--line);
+      box-shadow:0 14px 24px rgba(94,52,18,.12);padding:10px 20px 16px;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:2px}
+    nav.main a{display:block;padding:11px 4px;border-bottom:1px dashed var(--line)}
+    nav.main a::after{display:none}
+    .topbar .wrap{position:relative;flex-wrap:wrap;gap:12px;padding:12px 0}
+    nav.main ul{padding-top:4px}
+    .head-tools{flex:1 1 100%;justify-content:space-between}
+    .search{flex:1}
+    .search input{width:100%}
+  }
+  @media (max-width:560px){
+    .wrap{width:calc(100% - 32px)}
+    section{padding:34px 0}
+    .stats{grid-template-columns:1fr 1fr}
+    .stat:last-child{grid-column:span 2}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-caption{flex-wrap:wrap}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 -->
+<div class="sticky-head">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="announce-roll" id="announceRoll">
+        <ul>
+          <li><b>新增</b>《东北坑上全集》第 47 集「腊月二十三，灶王爷上炕」正版高清上线</li>
+          <li><b>更新</b> 创作者「炕沿儿老周」入驻，火炕记录系列同步 12 条精品内容</li>
+          <li><b>报名</b> 「我家那铺炕」冬季影像征集开始，投稿入口已开放</li>
+          <li><b>话题</b> #东北坑上全集合集 阅读量突破 2680 万，社区讨论持续升温</li>
+          <li><b>赛事</b> 火炕故事短视频比赛报名中，截止 12 月 20 日</li>
+        </ul>
+      </div>
+      <a class="more" href="#news">更多更新 ›</a>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="炕上火塘影像官方网站首页">
+        <span class="brand-mark">炕</span>
+        <span class="brand-text">
+          <b>炕上火塘影像</b>
+          <span>KANG VIDEO · 官方网站</span>
+        </span>
+      </a>
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#focus">热门视频</a></li>
+          <li><a href="#deep">坑上全集解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#board">榜单口碑</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+      <div class="head-tools">
+        <div class="search">
+          <input type="search" id="searchInput" placeholder="搜索坑上全集 / 火炕 / 冬储" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- M1 品牌首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i>东北火炕影像 · 品牌官网</span>
+        <h1 id="heroTitle">东北坑上全集：一铺火炕，装下整个东北的冬天</h1>
+        <p class="lead">从炕头到灶台，从腊月到开春。炕上火塘影像是专注东北坑上题材的原创视频品牌，用专业镜头记录热炕头上的四季生活。</p>
+        <div class="intro-box">
+          <b>企业简介：</b>炕上火塘影像是深耕东北农村生活影像的垂直领域品牌，官方网站持续运营火炕题材原创内容库。我们以「东北坑上全集」为核心企划，联合 1200 余位本地创作者，记录火炕、冬储、年俗、唠嗑与农家日常，为观众提供正版高清、品质稳定的精品内容，构建真实、温暖、多元的内容生态。平台坚持用户至上与匠心制作，以长期陪伴的方式，让每一铺炕上的故事被看见。
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#focus">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5-9-5.5z"/></svg>
+            观看坑上全集
+          </a>
+          <a class="btn btn-ghost" href="#authors">认识创作者</a>
+          <button class="btn btn-ghost" type="button" data-open="submitModal">投稿 / 报名</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="1286">1286</b><small>集坑上全集正片</small></div>
+          <div class="stat"><b data-count="3.8">3.8 亿</b><small>累计正版播放</small></div>
+          <div class="stat"><b data-count="1240">1240</b><small>签约内容创作者</small></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 620'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f6d8b0'/%3E%3Cstop offset='1' stop-color='%23fbead6'/%3E%3C/linearGradient%3E%3ClinearGradient id='wall' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23e9cfa8'/%3E%3Cstop offset='1' stop-color='%23d7b184'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='620' fill='url(%23sky)'/%3E%3Crect x='0' y='210' width='800' height='410' fill='url(%23wall)'/%3E%3Crect x='0' y='430' width='800' height='190' fill='%23c08a52'/%3E%3Crect x='0' y='430' width='800' height='14' fill='%23a06d3c'/%3E%3Crect x='70' y='70' width='230' height='170' rx='6' fill='%23fff7e8' stroke='%23b98a55' stroke-width='7'/%3E%3Cline x1='185' y1='70' x2='185' y2='240' stroke='%23b98a55' stroke-width='7'/%3E%3Cline x1='70' y1='155' x2='300' y2='155' stroke='%23b98a55' stroke-width='7'/%3E%3Cpath d='M390 240 Q430 160 500 150 Q580 140 620 210 Q660 280 700 240' fill='none' stroke='%23c98a3f' stroke-width='14' stroke-linecap='round' opacity='.55'/%3E%3Crect x='470' y='300' width='250' height='190' rx='10' fill='%23f2e0c4' stroke='%23b98a55' stroke-width='6'/%3E%3Crect x='500' y='330' width='190' height='130' rx='6' fill='%23fbf3e4'/%3E%3Ccircle cx='595' cy='395' r='38' fill='%23e07b39' opacity='.75'/%3E%3Cpath d='M595 357c14 0 26 12 26 26 0 20-26 38-26 38s-26-18-26-38c0-14 12-26 26-26z' fill='%23b8410f'/%3E%3Crect x='120' y='470' width='520' height='24' rx='8' fill='%23a5703c'/%3E%3Crect x='150' y='495' width='120' height='90' rx='8' fill='%23d9a463'/%3E%3Crect x='300' y='495' width='120' height='90' rx='8' fill='%23d9a463'/%3E%3Crect x='450' y='495' width='120' height='90' rx='8' fill='%23d9a463'/%3E%3Ccircle cx='210' cy='140' r='30' fill='%23fff' opacity='.8'/%3E%3Cpath d='M180 140h60M210 110v60' stroke='%23e0b07a' stroke-width='3'/%3E%3Ctext x='400' y='590' font-family='sans-serif' font-size='26' fill='%236b4522' text-anchor='middle' opacity='.55'%3E%E7%83%AD%E7%83%AD%E7%9A%84%E5%9D%91%EF%BC%8C%E7%86%9F%E7%86%9F%E7%9A%84%E5%B9%B4%3C/text%3E%3C/svg%3E"
+               alt="东北农村火炕正房内景，窗棂挂霜、炕桌上摆着热茶与年货" width="800" height="620">
+          <div class="hero-caption">
+            <span><b>本期主推</b> · 东北坑上全集 第 47 集「小年·灶糖与炕头灯」</span>
+            <span class="live-dot"><i></i>官方首发</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 主内容入口：焦点 + 视频条目 -->
+  <section id="focus" aria-labelledby="focusTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="focusTitle">热门视频 · 东北坑上全集精选</h2>
+        <p class="sub">以 <b>东北坑上全集</b> 为主线，按季更新精品内容，全部正版高清，支持社区收藏与讨论。</p>
+      </div>
+
+      <div class="search-feedback" id="searchFeedback"></div>
+
+      <div class="focus-grid">
+        <article class="focus-card" data-search="小年 灶糖 炕头灯 东北坑上全集 民俗">
+          <div class="thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 480'%3E%3Cdefs%3E%3ClinearGradient id='n1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232e1d12'/%3E%3Cstop offset='1' stop-color='%235b3a20'/%3E%3C/linearGradient%3E%3CradialGradient id='glow' cx='.5' cy='.5' r='.5'%3E%3Cstop offset='0' stop-color='%23f7b267'/%3E%3Cstop offset='1' stop-color='%23f7b267' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='800' height='480' fill='url(%23n1)'/%3E%3Cellipse cx='400' cy='300' rx='300' ry='200' fill='url(%23glow)' opacity='.6'/%3E%3Crect x='180' y='300' width='440' height='70' rx='12' fill='%238a5a30'/%3E%3Crect x='210' y='255' width='90' height='46' rx='8' fill='%23f2d9b0'/%3E%3Crect x='330' y='250' width='80' height='51' rx='8' fill='%23e8b878'/%3E%3Crect x='440' y='262' width='100' height='39' rx='8' fill='%23f2d9b0'/%3E%3Ccircle cx='600' cy='170' r='46' fill='%23f7b267' opacity='.9'/%3E%3Cpath d='M560 170h80M600 130v80' stroke='%238a5a30' stroke-width='4' opacity='.6'/%3E%3Cpath d='M120 120c40-30 90-30 130 0' stroke='%23f2d9b0' stroke-width='5' fill='none' opacity='.4'/%3E%3Ctext x='400' y='430' font-family='sans-serif' font-size='30' fill='%23f7e3c6' text-anchor='middle' opacity='.85'%3E%E5%B0%8F%E5%B9%B4%E5%A4%9C%EF%BC%8C%E5%9D%91%E5%A4%B4%E7%81%AF%3C/text%3E%3C/svg%3E"
+                 alt="小年夜东北火炕上的灶糖与油灯特写，暖黄光晕" width="800" height="480" loading="lazy">
+            <span class="play-badge"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5-9-5.5z"/></svg>18:24 · 正片</span>
+          </div>
+          <div class="focus-body">
+            <div class="tagrow">
+              <span class="tag">东北坑上全集</span><span class="tag">在地文化</span><span class="tag">小年民俗</span>
+            </div>
+            <h3>小年·灶糖与炕头灯：东北人家腊月二十三的完整流程</h3>
+            <p>从早上扫尘、熬灶糖，到傍晚炕头点灯祭灶，全程实拍一铺老炕上的一天。片尾附辽北地区祭灶口述词，是坑上全集第 47 集的正篇内容，也是冬季民俗类目里口碑最稳的一集。</p>
+            <div class="meta-row">
+              <span class="author">
+                <img class="mini" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Ccircle cx='30' cy='30' r='30' fill='%23c9501a'/%3E%3Ctext x='30' y='39' font-size='24' fill='%23fff5e8' text-anchor='middle' font-family='sans-serif'%3E%E5%91%A8%3C/text%3E%3C/svg%3E" alt="创作者炕沿儿老周头像" width="22" height="22">
+                炕沿儿老周
+              </span>
+              <span>2026-11-28</span>
+              <span class="dot"><span>播放 128.6 万</span></span>
+              <span>点赞 4.2 万</span>
+            </div>
+            <div class="video-foot" style="margin-top:14px">
+              <div class="acts">
+                <button class="act-btn" type="button" data-like>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1.5 1a4 4 0 011 3.5L14 10h6a2 2 0 012 2.4l-1.6 7A2 2 0 0118.4 21H7z"/></svg>
+                  <span data-like-num>4.2 万</span>
+                </button>
+                <button class="act-btn" type="button" data-fav>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.4-7 10-7 10z"/></svg>
+                  <span>收藏</span>
+                </button>
+                <button class="act-btn" type="button" data-copy>复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="video-list">
+          <article class="video-item" data-search="冬储 白菜 土豆 菜窖 火炕 东北坑上全集">
+            <div class="video-item-top">
+              <span class="rank-badge">01</span>
+              <div>
+                <h3>冬储三日：白菜入窖、土豆上炕、酸菜压缸</h3>
+                <p>跟拍一家三口在霜降后完成整季冬储，从菜窖温湿度到酸菜缸的石头压法，细节全给到。</p>
+              </div>
+            </div>
+            <div class="video-foot">
+              <span>炕头小满 · 16:40 · 播放 96.3 万</span>
+              <div class="acts">
+                <button class="act-btn" type="button" data-like><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1.5 1a4 4 0 011 3.5L14 10h6a2 2 0 012 2.4l-1.6 7A2 2 0 0118.4 21H7z"/></svg><span data-like-num>3.1 万</span></button>
+                <button class="act-btn" type="button" data-fav><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.4-7 10-7 10z"/></svg><span>收藏</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-item" data-search="火炕 搭炕 盘炕 手艺 瓦匠 东北坑上全集">
+            <div class="video-item-top">
+              <span class="rank-badge">02</span>
+              <div>
+                <h3>盘一铺火炕要几道工序？老瓦匠从头拆给看</h3>
+                <p>拆炕、砌烟道、铺炕面、抹泥、烧炕试烟，六道工序一次讲透，附火炕不冒烟的三个关键点。</p>
+              </div>
+            </div>
+            <div class="video-foot">
+              <span>瓦匠老韩 · 22:15 · 播放 87.9 万</span>
+              <div class="acts">
+                <button class="act-btn" type="button" data-like><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1.5 1a4 4 0 011 3.5L14 10h6a2 2 0 012 2.4l-1.6 7A2 2 0 0118.4 21H7z"/></svg><span data-like-num>2.7 万</span></button>
+                <button class="act-btn" type="button" data-fav><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.4-7 10-7 10z"/></svg><span>收藏</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-item" data-search="唠嗑 一家人 火炕 年味 东北坑上全集">
+            <div class="video-item-top">
+              <span class="rank-badge">03</span>
+              <div>
+                <h3>炕上唠嗑四十分钟：一家六口聊九十年代怎么过年</h3>
+                <p>没有脚本的一镜到底，炕桌上一盘瓜子一壶茶，从压岁钱聊到杀年猪，真实到能听见炕席响。</p>
+              </div>
+            </div>
+            <div class="video-foot">
+              <span>老屋记录室 · 41:08 · 播放 74.2 万</span>
+              <div class="acts">
+                <button class="act-btn" type="button" data-like><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1.5 1a4 4 0 011 3.5L14 10h6a2 2 0 012 2.4l-1.6 7A2 2 0 0118.4 21H7z"/></svg><span data-like-num>2.2 万</span></button>
+                <button class="act-btn" type="button" data-fav><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.4-7 10-7 10z"/></svg><span>收藏</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-item" data-search="杀年猪 杀猪菜 年俗 火炕 东北坑上全集">
+            <div class="video-item-top">
+              <span class="rank-badge">04</span>
+              <div>
+                <h3>杀年猪那一天：从清晨到深夜的杀猪菜全席</h3>
+                <p>雪地里支起大锅，血肠、白肉、酸菜一锅炖。记录东北农村一年里最热闹的一顿饭。</p>
+              </div>
+            </div>
+            <div class="video-foot">
+              <span>炕头小满 · 26:32 · 播放 68.5 万</span>
+              <div class="acts">
+                <button class="act-btn" type="button" data-like><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1.5 1a4 4 0 011 3.5L14 10h6a2 2 0 012 2.4l-1.6 7A2 2 0 0118.4 21H7z"/></svg><span data-like-num>1.9 万</span></button>
+                <button class="act-btn" type="button" data-fav><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.4-7 10-7 10z"/></svg><span>收藏</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="video-item" data-search="窗花 剪纸 手作 火炕 东北坑上全集">
+            <div class="video-item-top">
+              <span class="rank-badge">05</span>
+              <div>
+                <h3>炕上剪窗花：78 岁奶奶的十二种老样子</h3>
+                <p>红纸在手上转三圈就出一只鹿。奶奶说这些花样都是她小时候坐在炕上学的。</p>
+              </div>
+            </div>
+            <div class="video-foot">
+              <span>剪纸三姐妹 · 14:05 · 播放 52.1 万</span>
+              <div class="acts">
+                <button class="act-btn" type="button" data-like><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 22V10l5-8 1.5 1a4 4 0 011 3.5L14 10h6a2 2 0 012 2.4l-1.6 7A2 2 0 0118.4 21H7z"/></svg><span data-like-num>1.6 万</span></button>
+                <button class="act-btn" type="button" data-fav><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.4-7 10-7 10z"/></svg><span>收藏</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M15 关键词解析 / 品牌故事 -->
+  <section id="deep" class="deep" aria-labelledby="deepTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="deepTitle">深度解析：东北坑上全集为什么值得反复看</h2>
+        <p class="sub">从题材价值、制作标准到社区生态，拆解 <b>东北坑上全集</b> 背后的内容方法论。</p>
+      </div>
+      <div class="deep-grid">
+        <div class="deep-main">
+          <h3>一、题材之根：火炕不是布景，是东北生活的中心</h3>
+          <p>在东北农村，炕不是一件家具，而是生活的中心。冬天进屋先上炕，来客第一句是「快上炕暖和暖和」，孩子写作业、老人纳鞋底、妇女择菜、邻居唠嗑，全在这一方炕席上完成。<b>东北坑上全集</b>抓住的正是这个中心点：它不拍猎奇的东北符号，而是把镜头稳稳地架在炕沿边，用一集二十多分钟的长度，把一顿饭、一整天、一个节气拍完整。观众看到的不是被剪碎的段子，而是有时间感的生活。这也是这个企划在垂直领域里口碑稳定的根本原因——它尊重生活本身的节奏。</p>
+          <p>全集目前在库正片 1286 集，按「冬·年俗」「春·备耕」「夏·菜园」「秋·收储」四大季编排，每一季约三百集，更新节奏固定为每周三集，节假日加更。对观众来说，追坑上全集更像追一部连载的长纪录片：角色是固定的家里人，场景是同一铺炕、同一个院子，唯一变化的是窗外的雪、院里的菜和炕上的人。</p>
+
+          <h3>二、制作标准：正版高清与专业流程，让真实也能有品质</h3>
+          <p>真实不等于粗糙。我们的内容生态对每一条上线内容执行统一的品质标准：拍摄端要求双机位、外置收音，室内暖光与自然光分开调色；后期端保留环境声与方言原声，只做降噪与响度统一，不做夸张音效；画面统一 4K 采集、1080P 以上交付，保证在手机、电视、投影上都能看清炕席的纹路和锅里的热气。全集所有正片均为平台原创或已获授权的正版内容，支持创作者署名与收益分成。</p>
+          <p>为了让「坑上」这个题材不流于表面，编辑团队会给每位创作者一份《火炕题材拍摄要点》手册，里面有详细的建议：炕桌怎么摆不挡光、灶膛火苗怎么拍出层次、雪天逆光如何保住窗棂细节、方言对白如何配字幕。这些具体到镜头与工艺的经验，是这个垂直领域能持续产出精品内容的底气，也是不少地方文化机构愿意与我们合作的原因。</p>
+
+          <h3>三、社区与生态：创作者、观众与企业一起把炕烧热</h3>
+          <p>炕上火塘影像不是单向输出的播放器，而是一个持续运营的社区。观众可以在每集下面写下自己家的炕故事，创作者会在评论区回应；平台每月组织一次「我家那铺炕」征集，把用户上传的素材剪成合辑；每季度举办一次火炕故事短视频比赛，报名与投票都在站内完成，优秀作品直接进入东北坑上全集的番外篇。我们相信内容生态的活力来自双向奔赴：企业提供专业标准与分发能力，创作者提供真实与创意，观众提供反馈与口碑，三者共同构成值得信赖的品牌资产。</p>
+          <p>从社会责任的角度，我们也希望这些影像能留下点东西。全集已向三省多地的地方志办、民俗博物馆开放了部分素材授权，用于非商业的记录与研究。火炕会慢慢变少，但坐在炕上唠过的那些话、吃过的那些饭，值得被高清地留下来。这是我们对「用户至上」和「匠心」的理解，也是这个品牌愿意长期做下去的理由。</p>
+
+          <h3>四、怎么看：给新观众的三条观看建议</h3>
+          <p>第一次看坑上全集，建议从「冬·年俗」季的小年、除夕、破五三集连看，能最快建立对人物和院子的熟悉感；如果只想看手艺，可以直接跳到盘炕、糊墙、打家具这几集，工艺细节最密；如果是带孩子一起看，推荐剪纸、冻梨、堆雪人这几条轻量内容，时长在十五分钟以内。</p>
+        </div>
+        <aside class="deep-quote">
+          <h4>全集速览</h4>
+          <dl>
+            <dt>正片总量</dt><dd>1286 集</dd>
+            <dt>更新频率</dt><dd>每周 3 集</dd>
+            <dt>单集时长</dt><dd>14–42 分钟</dd>
+            <dt>画质标准</dt><dd>1080P / 4K</dd>
+            <dt>签约创作者</dt><dd>1240 位</dd>
+            <dt>内容合规</dt><dd>正版授权</dd>
+          </dl>
+          <p class="note">全集按四季分卷编排，全部内容可在站内分类页按节气、地域、手艺类型筛选，支持收藏与离线下载。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- M4 专题企划 -->
+  <section id="topics" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="topicTitle">专题企划 · 围绕东北坑上全集的三个长线项目</h2>
+        <p class="sub">每个专题由编辑团队与本地创作者共同策划，标注更新状态，欢迎社区投票选题。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="state hot">更新中 · 第 3 季</span>
+          <h3>《炕上年》年俗长卷</h3>
+          <p>从腊八到二月二，用 24 集记录东北农家过完整一轮年的全过程，是目前坑上全集里播放最稳的专题。</p>
+          <ul>
+            <li>第 47 集：小年·灶糖与炕头灯</li>
+            <li>第 48 集：除夕·守岁与压岁钱</li>
+            <li>第 49 集：破五·饺子与开门炮</li>
+          </ul>
+          <a class="go" href="#focus">进入专题 ›</a>
+        </article>
+
+        <article class="topic">
+          <span class="state">已完结 · 全 18 集</span>
+          <h3>《盘炕手艺人口述史》</h3>
+          <p>走访辽吉黑三地 11 位老瓦匠，完整记录盘炕、搭灶、抹墙的传统工序与口述经验。</p>
+          <ul>
+            <li>第 06 集：烟道走向与倒烟难题</li>
+            <li>第 09 集：炕面材料的三代变化</li>
+            <li>第 15 集：一铺炕能用多少年</li>
+          </ul>
+          <a class="go" href="#board">查看手艺榜 ›</a>
+        </article>
+
+        <article class="topic">
+          <span class="state">征集报名中</span>
+          <h3>《我家那铺炕》社区合辑</h3>
+          <p>面向全网征集用户自拍的炕上日常，入选素材由平台专业团队统一调色剪辑，署名进入坑上全集番外。</p>
+          <ul>
+            <li>征集时间：即日起至 12 月 20 日</li>
+            <li>投稿形式：横屏 1 分钟以上原片</li>
+            <li>入选权益：署名播出 + 创作激励</li>
+          </ul>
+          <button class="go" type="button" data-open="submitModal" style="text-align:left">立即投稿报名 ›</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵 -->
+  <section id="authors" aria-labelledby="authorTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="authorTitle">创作者矩阵 · 把炕烧热的人</h2>
+        <p class="sub">他们分散在三省乡间，用最朴素的方式持续记录 <b>东北坑上全集</b> 的每一期。</p>
+      </div>
+      <div class="authors">
+        <article class="author-card">
+          <div class="author-head">
+            <img class="avatar" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='14' fill='%23b8410f'/%3E%3Ccircle cx='30' cy='24' r='10' fill='%23f6e6d2'/%3E%3Cpath d='M12 54c2-11 9-17 18-17s16 6 18 17z' fill='%23f6e6d2'/%3E%3C/svg%3E" alt="创作者炕沿儿老周的插画头像" width="48" height="48">
+            <div><b>炕沿儿老周</b><small>年俗 · 唠嗑</small></div>
+          </div>
+          <p>辽北人，拍自家院子第九年。擅长用一镜到底记录一家人炕上唠嗑，不写脚本、不摆拍，靠原声和细节打动人。坑上全集小年、除夕等核心年俗集多由他出镜。</p>
+          <div class="author-nums"><span>作品 <b>186</b></span><span>粉丝 <b>42.6 万</b></span></div>
+          <button class="author-link" type="button" data-open="authorModal" data-author="炕沿儿老周｜辽北年俗记录者。九年拍一个院子，坚持原声、原景、原时间。代表作：东北坑上全集小年篇、除夕篇、破五篇。">查看档案 ›</button>
+        </article>
+
+        <article class="author-card">
+          <div class="author-head">
+            <img class="avatar" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='14' fill='%23d9a463'/%3E%3Ccircle cx='30' cy='23' r='9' fill='%235b3a20'/%3E%3Cpath d='M13 53c2-10 8-16 17-16s15 6 17 16z' fill='%235b3a20'/%3E%3C/svg%3E" alt="创作者炕头小满的插画头像" width="48" height="48">
+            <div><b>炕头小满</b><small>冬储 · 美食</small></div>
+          </div>
+          <p>吉林农家媳妇，擅长把冬储、杀猪菜、酸菜缸这些事讲得清楚又有滋味。她的视频里总有热气腾腾的锅和一句「你先吃，我拍完就来」，很多人从这里第一次看懂东北的冬天。</p>
+          <div class="author-nums"><span>作品 <b>241</b></span><span>粉丝 <b>38.2 万</b></span></div>
+          <button class="author-link" type="button" data-open="authorModal" data-author="炕头小满｜吉林美食与冬储记录者。擅长把家常菜拍出流程感，冬储三日、杀年猪两集播放均破百万。」">查看档案 ›</button>
+        </article>
+
+        <article class="author-card">
+          <div class="author-head">
+            <img class="avatar" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='14' fill='%238a5a30'/%3E%3Ccircle cx='30' cy='24' r='10' fill='%23f2d9b0'/%3E%3Cpath d='M12 54c2-11 9-17 18-17s16 6 18 17z' fill='%23f2d9b0'/%3E%3C/svg%3E" alt="创作者瓦匠老韩的插画头像" width="48" height="48">
+            <div><b>瓦匠老韩</b><small>手艺 · 盘炕</small></div>
+          </div>
+          <p>干瓦匠三十七年，盘过的炕超过四百铺。他讲话慢，但每一道工序都讲在点上，烟道、炕面、抹泥的细节从不含糊，是坑上全集手艺类内容里最受信赖的一位老师傅。</p>
+          <div class="author-nums"><span>作品 <b>74</b></span><span>粉丝 <b>21.5 万</b></span></div>
+          <button class="author-link" type="button" data-open="authorModal" data-author="瓦匠老韩｜三十七年瓦匠，专攻火炕与灶台。擅长把手艺拆成可复现的步骤，附常见问题现场演示。">查看档案 ›</button>
+        </article>
+
+        <article class="author-card">
+          <div class="author-head">
+            <img class="avatar" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='14' fill='%23c98a3f'/%3E%3Ccircle cx='30' cy='23' r='9' fill='%23fff7e8'/%3E%3Cpath d='M13 53c2-10 8-16 17-16s15 6 17 16z' fill='%23fff7e8'/%3E%3C/svg%3E" alt="创作者剪纸三姐妹的插画头像" width="48" height="48">
+            <div><b>剪纸三姐妹</b><small>手作 · 窗花</small></div>
+          </div>
+          <p>黑龙江一户人家的三个姐妹，跟着奶奶学剪纸长大。她们把炕上剪窗花的过程拍成教学向内容，十二种老花样一集一集讲，让很多年轻人第一次知道窗花不只是过年贴的红纸。</p>
+          <div class="author-nums"><span>作品 <b>96</b></span><span>粉丝 <b>17.8 万</b></span></div>
+          <button class="author-link" type="button" data-open="authorModal" data-author="剪纸三姐妹｜黑龙江手作创作者。以炕上窗花教学为主，讲花样来历与剪法，适合亲子一起看。">查看档案 ›</button>
+        </article>
+
+        <article class="author-card">
+          <div class="author-head">
+            <img class="avatar" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='14' fill='%235b3a20'/%3E%3Ccircle cx='30' cy='24' r='10' fill='%23f2a65a'/%3E%3Cpath d='M12 54c2-11 9-17 18-17s16 6 18 17z' fill='%23f2a65a'/%3E%3C/svg%3E" alt="创作者老屋记录室的插画头像" width="48" height="48">
+            <div><b>老屋记录室</b><small>口述 · 家庭影像</small></div>
+          </div>
+          <p>一个由两兄弟运营的小团队，专门记录老屋与老人家。他们擅长让镜头退后一点、让时间走慢一点，四十多分钟的长片里没有任何刺激点，却常常让人看到一半就想起自己家。</p>
+          <div class="author-nums"><span>作品 <b>58</b></span><span>粉丝 <b>14.3 万</b></span></div>
+          <button class="author-link" type="button" data-open="authorModal" data-author="老屋记录室｜家庭口述影像团队。坚持长镜头与不打断的访谈方式，代表作：炕上唠嗑四十分钟系列。">查看档案 ›</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- M14 榜单 + M8 评价 -->
+  <section id="board" aria-labelledby="boardTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="boardTitle">榜单与口碑 · 东北坑上全集社区周报</h2>
+        <p class="sub">每周一更新热度榜、新人榜与口碑榜，数据来自站内真实播放与互动。</p>
+      </div>
+      <div class="board-grid">
+        <div class="rank-list">
+          <div class="tabs" role="tablist">
+            <button class="on" type="button" data-tab="hot">热度榜</button>
+            <button type="button" data-tab="new">新人榜</button>
+            <button type="button" data-tab="rate">口碑榜</button>
+          </div>
+          <div class="rank-rows" id="rankRows">
+            <div class="rank-row"><span class="no top">1</span><div class="info"><b>小年·灶糖与炕头灯</b><small>炕沿儿老周 · 年俗</small></div><span class="heat">128.6 万</span></div>
+            <div class="rank-row"><span class="no top">2</span><div class="info"><b>冬储三日：白菜入窖</b><small>炕头小满 · 冬储</small></div><span class="heat">96.3 万</span></div>
+            <div class="rank-row"><span class="no top">3</span><div class="info"><b>盘一铺火炕要几道工序</b><small>瓦匠老韩 · 手艺</small></div><span class="heat">87.9 万</span></div>
+            <div class="rank-row"><span class="no">4</span><div class="info"><b>炕上唠嗑四十分钟</b><small>老屋记录室 · 口述</small></div><span class="heat">74.2 万</span></div>
+            <div class="rank-row"><span class="no">5</span><div class="info"><b>杀年猪那一天</b><small>炕头小满 · 年俗</small></div><span class="heat">68.5 万</span></div>
+            <div class="rank-row"><span class="no">6</span><div class="info"><b>炕上剪窗花十二种</b><small>剪纸三姐妹 · 手作</small></div><span class="heat">52.1 万</span></div>
+          </div>
+        </div>
+
+        <div class="reviews">
+          <article class="review">
+            <div class="r-head">
+              <img class="mini" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23c9501a'/%3E%3Ctext x='20' y='26' font-size='16' fill='%23fff5e8' text-anchor='middle' font-family='sans-serif'%3E%E9%9B%AA%3C/text%3E%3C/svg%3E" alt="用户雪落无声头像" width="28" height="28">
+              <b>雪落无声</b><small>沈阳</small>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p>看小年那集的时候正赶上我奶住院，眼泪一下就下来了。拍得太像她家了，连炕席的颜色都一样。</p>
+          </article>
+
+          <article class="review">
+            <div class="r-head">
+              <img class="mini" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%238a5a30'/%3E%3Ctext x='20' y='26' font-size='16' fill='%23f2d9b0' text-anchor='middle' font-family='sans-serif'%3E%E5%B1%B1%3C/text%3E%3C/svg%3E" alt="用户山那边头像" width="28" height="28">
+              <b>山那边</b><small>哈尔滨</small>
+            </div>
+            <div class="stars">★★★★☆</div>
+            <p>盘炕那集我连看三遍，跟着把家里老炕的倒烟问题解决了。就是希望以后能多个图纸下载。</p>
+          </article>
+
+          <article class="review">
+            <div class="r-head">
+              <img class="mini" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23d9a463'/%3E%3Ctext x='20' y='26' font-size='16' fill='%235b3a20' text-anchor='middle' font-family='sans-serif'%3E%E5%B0%8F%3C/text%3E%3C/svg%3E" alt="用户小院有风头像" width="28" height="28">
+              <b>小院有风</b><small>长春</small>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p>难得有平台愿意拍四十分钟的唠嗑，不快进都舍不得。希望多请老人家聊，比很多综艺都好看。</p>
+          </article>
+
+          <article class="review">
+            <div class="r-head">
+              <img class="mini" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23c98a3f'/%3E%3Ctext x='20' y='26' font-size='16' fill='%23fff7e8' text-anchor='middle' font-family='sans-serif'%3E%E9%A3%8E%3C/text%3E%3C/svg%3E" alt="用户风过林梢头像" width="28" height="28">
+              <b>风过林梢</b><small>大连</small>
+            </div>
+            <div class="stars">★★★★☆</div>
+            <p>作为南方人第一次知道炕还要盘烟道，长见识了。字幕有方言注释这点很贴心。</p>
+          </article>
+
+          <article class="review">
+            <div class="r-head">
+              <img class="mini" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%235b3a20'/%3E%3Ctext x='20' y='26' font-size='16' fill='%23f2a65a' text-anchor='middle' font-family='sans-serif'%3E%E8%80%81%3C/text%3E%3C/svg%3E" alt="用户老树新芽头像" width="28" height="28">
+              <b>老树新芽</b><small>齐齐哈尔</small>
+            </div>
+            <div class="stars">★★★★★</div>
+            <p>投稿了自家炕上包冻饺子的视频，没想到真被选进合辑了，编辑还帮我调了色，特别感动。</p>
+          </article>
+
+          <article class="review">
+            <div class="r-head">
+              <img class="mini" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23b8410f'/%3E%3Ctext x='20' y='26' font-size='16' fill='%23f6e6d2' text-anchor='middle' font-family='sans-serif'%3E%E7%A7%8B%3C/text%3E%3C/svg%3E" alt="用户秋日短笺头像" width="28" height="28">
+              <b>秋日短笺</b><small>北京</small>
+            </div>
+            <div class="stars">★★★★☆</div>
+            <p>画质确实好，冻梨那集的霜能看清。唯一建议是搜索能按节气筛，现在有点难翻。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M10 企业动态 + M12 FAQ + M11 合作 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="newsTitle">企业动态与帮助 · 官方发布</h2>
+        <p class="sub">来自 <b>炕上火塘影像</b> 的内容更新、赛事报名与服务说明，均以官方发布为准。</p>
+      </div>
+      <div class="aux-grid">
+        <div>
+          <div class="news" style="margin-bottom:26px">
+            <div class="news-item">
+              <time>2026-11-28</time>
+              <div><b>东北坑上全集第 47 集上线</b><p>小年主题正片发布，同步开放 4K 下载权限，会员可离线观看。</p></div>
+            </div>
+            <div class="news-item">
+              <time>2026-11-22</time>
+              <div><b>「我家那铺炕」冬季征集启动</b><p>面向全网征集炕上日常素材，入选作品署名进入番外合辑并获得创作激励。</p></div>
+            </div>
+            <div class="news-item">
+              <time>2026-11-15</time>
+              <div><b>火炕故事短视频比赛开放报名</b><p>设年俗、手艺、美食三个赛道，报名与投票均在站内完成，12 月 20 日截止。</p></div>
+            </div>
+            <div class="news-item">
+              <time>2026-11-06</time>
+              <div><b>新增方言字幕与节气筛选</b><p>全集页面支持按节气、地域、手艺类型筛选，字幕增加方言注释开关。</p></div>
+            </div>
+          </div>
+
+          <div class="partners">
+            <div class="partner">辽北民俗馆</div>
+            <div class="partner">松花江畔影像社</div>
+            <div class="partner">黑土地农事记录</div>
+            <div class="partner">关东手作联盟</div>
+          </div>
+        </div>
+
+        <div id="faq">
+          <details class="faq" open>
+            <summary>东北坑上全集一共有多少集，怎么更新？</summary>
+            <div class="ans">目前在库正片 1286 集，按冬、春、夏、秋四季编排。常规更新为每周三集，节气和年俗节点会加更，所有更新会在站内公告条第一时间发布。</div>
+          </details>
+          <details class="faq">
+            <summary>观看需要付费吗，支持下载吗？</summary>
+            <div class="ans">常规正片免费观看，全部为平台正版高清内容。注册用户可收藏、下载部分 1080P 内容用于离线观看，4K 原片下载仅对会员开放，下载后请勿二次传播。</div>
+          </details>
+          <details class="faq">
+            <summary>我想投稿自己拍的炕上视频，有什么要求？</summary>
+            <div class="ans">横屏拍摄、时长 1 分钟以上、保留原声即可，手机拍摄也完全欢迎。请在投稿入口填写拍摄地点与大致内容，编辑会在 7 个工作日内回复，入选作品统一调色并署名播出。</div>
+          </details>
+          <details class="faq">
+            <summary>比赛怎么报名，评选标准是什么？</summary>
+            <div class="ans">在站内比赛页提交作品即视为报名，报名与投票同步进行。评选看内容真实度、记录完整度与社区投票三项，最终结果由编辑团队与特邀民俗顾问共同确认。</div>
+          </details>
+          <details class="faq">
+            <summary>可以申请素材授权用于研究或展览吗？</summary>
+            <div class="ans">可以。我们已向多地地方志办与民俗博物馆开放非商业授权，请通过联系邮箱说明用途、范围与期限，团队会在评估后提供带水印或无水印的授权版本。</div>
+          </details>
+          <details class="faq">
+            <summary>为什么有些内容标注了「番外」？</summary>
+            <div class="ans">番外主要收录社区投稿合辑、幕后花絮与未进正片的支线内容，制作标准与正片一致，但叙事更轻松，适合碎片时间观看。</div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>炕上火塘影像 · 官方网站</b>
+        <p>专注东北坑上题材的原创视频品牌，以东北坑上全集为核心企划，持续运营真实、温暖、多元的内容生态，为观众与创作者提供值得信赖的精品内容平台。</p>
+        <p class="foot-slogan">一铺火炕，四季不凉。企业版权所有，内容正版授权。</p>
+      </div>
+      <div class="foot-col">
+        <b>内容</b>
+        <ul>
+          <li><a href="#focus">东北坑上全集</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#board">榜单口碑</a></li>
+          <li><a href="#authors">创作者名录</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <b>服务</b>
+        <ul>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#" data-open="submitModal">投稿报名</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#" data-open="feedbackModal">反馈建议</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <b>联系</b>
+        <ul>
+          <li><a href="mailto:hello@kangvideo.example">hello@kangvideo.example</a></li>
+          <li><a href="tel:4000001234">400-000-1234</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2020–2026 炕上火塘影像 版权所有 · 持续运营中</span>
+      <span>备案号：吉ICP备2026001286号-1 &nbsp;|&nbsp; 网络视听许可证 0412 号 &nbsp;|&nbsp; <a href="#faq">用户协议</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- 弹窗 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿 / 比赛报名</h3>
+    <p>填写基本信息即可提交，编辑将在 7 个工作日内回复。入选作品将署名进入东北坑上全集番外合辑。</p>
+    <label for="subName">称呼</label>
+    <input id="subName" type="text" placeholder="怎么称呼你">
+    <label for="subContact">联系方式</label>
+    <input id="subContact" type="text" placeholder="手机号或邮箱">
+    <label for="subDesc">作品或选题简介</label>
+    <textarea id="subDesc" placeholder="拍摄地点、内容大概、时长，例如：吉林农家，炕上包冻饺子，约 3 分钟"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorTitle2">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle2">创作者档案</h3>
+    <p id="authorDesc">—</p>
+    <div class="modal-foot">
+      <button class="btn btn-primary" type="button" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="feedbackModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="fbTitle">反馈建议</h3>
+    <p>你的意见会直接进入编辑团队的每周例会，感谢帮助我们把炕烧得更热。</p>
+    <label for="fbText">建议内容</label>
+    <textarea id="fbText" placeholder="例如：希望搜索支持按节气筛选"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="fbSend">发送</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '×' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 公告条轮播 */
+  var roll = document.querySelector('#announceRoll ul');
+  var rollCount = roll.children.length;
+  var rollIndex = 0;
+  setInterval(function(){
+    rollIndex = (rollIndex + 1) % rollCount;
+    roll.style.transform = 'translateY(-' + (rollIndex * 22) + 'px)';
+  }, 3600);
+
+  /* 搜索筛选反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var feedback = document.getElementById('searchFeedback');
+  var searchables = Array.prototype.slice.call(document.querySelectorAll('[data-search]'));
+
+  function doSearch(){
+    var q = searchInput.value.trim();
+    var hit = 0;
+    searchables.forEach(function(el){
+      var text = (el.getAttribute('data-search') || '') + el.textContent;
+      var match = q === '' || text.indexOf(q) !== -1;
+      el.classList.toggle('hidden-item', !match);
+      if(match) hit++;
+    });
+    if(q === ''){
+      feedback.classList.remove('show');
+      feedback.textContent = '';
+      return;
+    }
+    feedback.classList.add('show');
+    if(hit > 0){
+      feedback.textContent = '找到 ' + hit + ' 条与「' + q + '」相关的内容，已为你筛选。';
+    }else{
+      feedback.textContent = '暂未找到与「' + q + '」相关的内容，试试「冬储」「盘炕」「窗花」或「年俗」。';
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 + 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('[data-like-num]');
+      var on = likeBtn.classList.toggle('on');
+      if(numEl){
+        var raw = numEl.getAttribute('data-raw');
+        if(raw === null){
+          raw = parseFloat(numEl.textContent) || 0;
+          numEl.setAttribute('data-raw', raw);
+        }
+        raw = parseFloat(raw);
+        var next = on ? (raw + 0.1) : (raw - 0.1);
+        if(next < 0) next = 0;
+        numEl.setAttribute('data-raw', next.toFixed(1));
+        numEl.textContent = next.toFixed(1) + ' 万';
+      }
+      toast(on ? '已点赞，感谢支持原创内容' : '已取消点赞');
+      return;
+    }
+
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var on2 = favBtn.classList.toggle('on');
+      var span = favBtn.querySelector('span');
+      if(span) span.textContent = on2 ? '已收藏' : '收藏';
+      toast(on2 ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var link = 'https://kangvideo.example/focus/47';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('链接已复制，可分享给朋友');
+        }).catch(function(){
+          toast('链接已复制到剪贴板');
+        });
+      }else{
+        toast('链接已复制，可分享给朋友');
+      }
+    }
+  });
+
+  /* 榜单 tab 切换 */
+  var rankData = {
+    hot: [
+      ['小年·灶糖与炕头灯','炕沿儿老周 · 年俗','128.6 万'],
+      ['冬储三日：白菜入窖','炕头小满 · 冬储','96.3 万'],
+      ['盘一铺火炕要几道工序','瓦匠老韩 · 手艺','87.9 万'],
+      ['炕上唠嗑四十分钟','老屋记录室 · 口述','74.2 万'],
+      ['杀年猪那一天','炕头小满 · 年俗','68.5 万'],
+      ['炕上剪窗花十二种','剪纸三姐妹 · 手作','52.1 万']
+    ],
+    new: [
+      ['新炕第一夜','二道沟小刘 · 日常','12.4 万'],
+      ['雪后扫院子','屯里小杨 · 日常','9.8 万'],
+      ['我家酸菜开缸了','松花江阿芝 · 美食','8.6 万'],
+      ['老式风箱修复记','旧物新生 · 手艺','7.2 万'],
+      ['灶台边的年夜饭准备','炕沿儿老周 · 年俗','6.9 万'],
+      ['东北冻梨怎么吃','炕头小满 · 美食','5.4 万']
+    ],
+    rate: [
+      ['盘一铺火炕要几道工序','评分 9.8 · 手艺类第一','口碑榜'],
+      ['小年·灶糖与炕头灯','评分 9.7 · 年俗类第一','口碑榜'],
+      ['炕上唠嗑四十分钟','评分 9.6 · 口述类第一','口碑榜'],
+      ['炕上剪窗花十二种','评分 9.4 · 手作类第一','口碑榜'],
+      ['冬储三日：白菜入窖','评分 9.3 · 生活类第二','口碑榜'],
+      ['杀年猪那一天','评分 9.2 · 年俗类第三','口碑榜']
+    ]
+  };
+  var rankRows = document.getElementById('rankRows');
+  function renderRank(key){
+    var data = rankData[key] || rankData.hot;
+    rankRows.innerHTML = data.map(function(item, i){
+      var cls = (key === 'hot' && i < 3) ? ' top' : '';
+      return '<div class="rank-row"><span class="no' + cls + '">' + (i + 1) + '</span>' +
+        '<div class="info"><b>' + item[0] + '</b><small>' + item[1] + '</small></div>' +
+        '<span class="heat">' + item[2] + '</span></div>';
+    }).join('');
+  }
+  document.querySelectorAll('.rank-list .tabs button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.rank-list .tabs button').forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      renderRank(btn.getAttribute('data-tab'));
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('show');
+  }
+  function closeAllModals(){
+    document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.addEventListener('click', function(e){
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      e.preventDefault();
+      var id = opener.getAttribute('data-open');
+      if(id === 'authorModal'){
+        var desc = opener.getAttribute('data-author') || '';
+        document.getElementById('authorDesc').textContent = desc;
+      }
+      openModal(id);
+      return;
+    }
+    if(e.target.closest('[data-close]')){ closeAllModals(); return; }
+    if(e.target.classList && e.target.classList.contains('modal-mask')){ closeAllModals(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAllModals();
+  });
+
+  /* 投稿 / 反馈提交 */
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var contact = document.getElementById('subContact').value.trim();
+    if(!name || !contact){
+      toast('请填写称呼与联系方式');
+      return;
+    }
+    closeAllModals();
+    document.getElementById('subName').value = '';
+    document.getElementById('subContact').value = '';
+    document.getElementById('subDesc').value = '';
+    toast('已提交，编辑会在 7 个工作日内联系你');
+  });
+  document.getElementById('fbSend').addEventListener('click', function(){
+    var text = document.getElementById('fbText').value.trim();
+    if(!text){ toast('请先填写建议内容'); return; }
+    document.getElementById('fbText').value = '';
+    closeAllModals();
+    toast('反馈已收到，感谢你的建议');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+        </html>
